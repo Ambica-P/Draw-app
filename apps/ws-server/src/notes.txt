@@ -1,0 +1,17 @@
+
+what is a wss used for?
+constant incoming and outgoing messages
+as sson as someone joins the chat room
+they should be able to send and recieve msgs
+
+1. check if they are authenticated to join the room or not to access msgs
+2. see what user is trying ot accomplish -> join/leave room/ chat
+
+=== checks both value and type (strict equality), while == allows type coercion (loose equality).
+
+
+>> Something to keep in mind is that, when creating backends, you are not the only one that 
+has access to end points, malicious users may attack as well thats why creating all sorts of checks is important 
+
+on connectuion-> 1. ws is statefull therefore add user to server state 
+then add user to db as well 
